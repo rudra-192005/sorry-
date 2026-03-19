@@ -95,14 +95,22 @@
 
     .mistake-note span {
       color: #ffb6b6;
-      font-weight bold;
+      font-weight: bold;
     }
 
     .footer-note {
       margin-top: 30px;
-      font-size: 0.9rem;
-      color: rgba(255,255,255,0.4);
+      font-size: 1rem;
+      color: rgba(255,255,255,0.5);
       letter-spacing: 1px;
+      display: flex;
+      justify-content: center;
+      gap: 15px;
+      flex-wrap: wrap;
+    }
+
+    .footer-note span {
+      font-size: 1.5rem;
     }
 
     .edit-instruction {
@@ -120,6 +128,28 @@
       border-radius: 12px;
       color: #ffd966;
     }
+
+    /* Extra emotional touches */
+    .tear-emoji {
+      font-size: 2rem;
+      display: inline-block;
+      margin: 0 5px;
+      animation: drop 2s infinite;
+    }
+
+    @keyframes drop {
+      0% { transform: translateY(-5px); opacity: 0.7; }
+      50% { transform: translateY(5px); opacity: 1; }
+      100% { transform: translateY(-5px); opacity: 0.7; }
+    }
+
+    .heartbreak-line {
+      display: flex;
+      justify-content: center;
+      gap: 8px;
+      margin: 15px 0;
+      color: #ffb3b3;
+    }
   </style>
 </head>
 <body>
@@ -128,44 +158,31 @@
     <h1>I'm so sorry</h1>
 
     <div class="letter">
-      <p>My dearest shreya ,</p>
-      <p>I never meant to hurt you. I know these words may feel like a mistake, but meeting you was never an error — it was real. Yet I’ve come to realize that I’m not the person you deserve, and staying would only cause more pain.</p>
-      <p>I have to let you go, not because you weren't enough, but because I need to face my own truth. Please know that this decision breaks my heart too.</p>
-      <p>I will always cherish the moments we shared, and I hope one day you can forgive me for the way things ended. you are always my fav one and this my best memories of my life. Kaash tum chaho mujhe meri tarah,
-Mujhe bhi ehsaas ho sab kuch teri tarah.
+      <p>😢 My love, my dearest... 💔</p>
+      <p>I never wanted to hurt you. Meeting you was never a mistake — you were the most beautiful accident of my life. But I have to let you go, and it's tearing me apart. 😭</p>
+      <p>Letting go of you is the hardest thing I've ever had to do. Every memory of us keeps pulling me back, but I know staying would only cause more pain. 🥀</p>
+      <p>Please know that this decision breaks my heart as much as it breaks yours. I'll carry the weight of this forever. 🌧️</p>
+      <p>I hope someday you can forgive me. Until then, take care of that beautiful heart of yours. 💔</p>
+      <div class="signature">— With a heart full of regret,<br><strong>[Your Name]</strong></div>
+    </div>
 
-Tujhe bhi takleef ho meri tarah,
-Jab main nazar-andaaz karoon tujhe teri tarah.
-
-Tu bhi tarse aur jaage meri tarah,
-Aur main so jaaun... beparwah... teri tarah."
-
-2. "Koi mujhse dil laga le, wo nahi hoon main.
-
-Koi mere us pyaar ke liye lad le, wo nahi hoon main.
-
-Koi mere liye us pyaar ke naam pe do shabd padh le, wo hoon main.
-
-Koi mujhe apni pehli pasand jaise rakhe, wo nahi hoon main.
-
-Koi mere saath apni pehli pasand ko bhulane ke liye rahe, wo hoon main.
-
-Koi mujhe waade karne ke baad chhod ke na jaaye, wo nahi hoon main.
-Koi apna dil sambhalne ke liye mera dil tod jaaye, wo hoon main."</p>
-      <div class="signature">— With a heavy heart,<br><strong>[your rudra ]
-    
+    <div class="heartbreak-line">
+      <span>😭</span> <span>💔</span> <span>🥀</span> <span>🌧️</span> <span>😢</span>
+    </div>
 
     <div class="mistake-note">
-      <span>✧</span> I was a mistake, but you were never one. 
-    
+      <span>✧</span> I was a mistake, but you were never one. <span>✧</span>
+    </div>
 
     <div class="footer-note">
-      💔 please take care of yourself 💔
+      <span class="tear-emoji">😢</span>
+      <span>please don't forget how much you meant to me</span>
+      <span class="tear-emoji">😭</span>
     </div>
 
     <!-- Edit these messages directly in the HTML -->
     <div class="edit-instruction">
-      ⚙️ <strong>Customize this message:</strong> Change the text inside the <code>&lt;div class="letter"&gt;</code> and the <code>&lt;div class="mistake-note"&gt;</code> above.
+      ⚙️ <strong>Customize this message:</strong> Change the text inside the <code>&lt;div class="letter"&gt;</code> and the <code>&lt;div class="mistake-note"&gt;</code> above. Replace <code>[Your Name]</code> with your actual name.
     </div>
   </div>
 </body>
